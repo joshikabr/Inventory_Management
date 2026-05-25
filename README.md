@@ -124,4 +124,4 @@ The app can be deployed directly on Vercel with the required Supabase environmen
 
 ## Live Demo
 
-https://v0-inventory-reservation-system-166kkc3u5.vercel.app/
+https://v0-inventory-reservation-system-pi.vercel.app/
